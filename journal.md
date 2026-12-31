@@ -1,0 +1,2 @@
+# 31/12/2026
+Scoping the initial backend and frontend of the project, establishing which functions will be handled by user-facing logic and which will be managed by the backend database. Identifying the initial politicians to target for data collection and defining benchmarks for measuring influence, using social media following across platforms such as Instagram and X (Twitter).
